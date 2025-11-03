@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* global */
+body { 
+  @apply bg-gradient-to-b from-[#0f172a] to-[#020617] text-zinc-100 font-sans overflow-hidden;
+ }
+
+/* simple fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in { animation: fadeIn .8s ease forwards; }
+.animate-fade-in-delay { animation: fadeIn 1.1s ease forwards; }
+
+@keyframes glowpulse {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+.glow-bg {
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(0,212,255,0.2), transparent 70%);
+  top: 10%;
+  left: 15%;
+  border-radius: 50%;
+  filter: blur(100%);
+  animation: glowPulse 6s infinite ease-in-out;
+  z-index: 0;
+}
+@keyframes glowPulse {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+.glow-bg {
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(0,212,255,0.2), transparent 70%);
+  top: 10%;
+  left: 15%;
+  border-radius: 50%;
+  filter: blur(100px);
+  animation: glowPulse 6s infinite ease-in-out;
+  z-index: 0;
+}
+.text-glow {
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
+}
+@keyframes glowPulse {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.2s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
