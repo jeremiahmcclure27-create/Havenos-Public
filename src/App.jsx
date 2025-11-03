@@ -40,7 +40,7 @@ function App() {
             <div className="links">
               <a href="https://www.instagram.com/mindofjeremiah/" target="_blank">Instagram</a>
               <a href="mailto:jeremiahmcclure27@gmail.com">Email</a>
-              <a href="https://github.com/jeremiahmcclure" target="_blank">Projects</a>
+              <a href="https://github.com/jeremiahmcclure27-create" target="_blank">Projects</a>
             </div>
           </div>
         )}
